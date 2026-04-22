@@ -1,5 +1,3 @@
-# References 
-
 This project would not be possible without the work completed by others.  
 
 H. Deng, M. R. Lyu, and I. King, “A generalized Co-HITS algorithm and its application to bipartite graphs,” in Proceedings of the 18th ACM conference on Information and knowledge management, New York, NY, USA: ACM, 2009, pp. 239–248.
